@@ -48,7 +48,7 @@ const PROJECTS: Project[] = [
     iconLabel: "Mesless",
     title: <T en="Say it messy. See it sorted." fr="Dites-le en vrac. Voyez-le en ordre." />,
     description: <T en="A daily planner that turns quick notes into an organized schedule, with habits, goals and sync across devices." fr="Un planificateur quotidien qui transforme des notes rapides en emploi du temps organisé, avec habitudes, objectifs et synchronisation entre appareils." />,
-    meta: <T en="· Live" fr="· En ligne" />,
+    meta: <T en="· Live · In development" fr="· En ligne · En développement" />,
     href: "https://planner-said.vercel.app",
     imageRatio: 1600 / 1067,
     image: "/mesless.webp",
