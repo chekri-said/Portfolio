@@ -1,5 +1,5 @@
 import { T } from "@/components/ui/lang";
-import { ArrowRight, BookOpen, MapPin } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, CalendarCheck, MapPin } from "lucide-react";
 import type { ComponentType, ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -16,6 +16,7 @@ type Project = {
   imageRatio: number;
   image: string;
   imageAlt: string;
+  href?: string;
 };
 
 const PROJECTS: Project[] = [
@@ -25,7 +26,7 @@ const PROJECTS: Project[] = [
     iconLabel: "LearnOva",
     title: <T en="A place for students to share what helps them learn." fr="Un espace où les étudiants partagent ce qui les aide à apprendre." />,
     description: <T en="Discover, save, rate and share courses, PDFs and links on development, design and IT." fr="Découvrir, sauvegarder, évaluer et partager des cours, PDF et liens en développement, design et informatique." />,
-    meta: <T en="PHP, MySQL · In development" fr="PHP, MySQL · En développement" />,
+    meta: <T en="· In development" fr="· En développement" />,
     imageRatio: 1347 / 767,
     image: "/learnova.png",
     imageAlt: "LearnOva",
@@ -36,10 +37,22 @@ const PROJECTS: Project[] = [
     iconLabel: "Hifd · حفظ",
     title: <T en="Always with the people you love." fr="Toujours avec eux." />,
     description: <T en="My next app, made to stay close to your loved ones." fr="Ma prochaine application, pour rester proche de ses proches." />,
-    meta: <T en="Coming soon" fr="Bientôt disponible" />,
-    imageRatio: 1352 / 764,
+    meta: <T en="· Coming soon" fr="· Bientôt disponible" />,
+    imageRatio:  1354 / 679,
     image: "/hifd.png",
     imageAlt: "Hifd app dashboard",
+  },
+  {
+    id: "mesless",
+    icon: CalendarCheck,
+    iconLabel: "Mesless",
+    title: <T en="Say it messy. See it sorted." fr="Dites-le en vrac. Voyez-le en ordre." />,
+    description: <T en="A daily planner that turns quick notes into an organized schedule, with habits, goals and sync across devices." fr="Un planificateur quotidien qui transforme des notes rapides en emploi du temps organisé, avec habitudes, objectifs et synchronisation entre appareils." />,
+    meta: <T en="· Live" fr="· En ligne" />,
+    href: "https://planner-said.vercel.app",
+    imageRatio: 1600 / 1067,
+    image: "/mesless.webp",
+    imageAlt: "Mesless daily planner",
   },
 ];
 
@@ -141,9 +154,22 @@ function ProjectCard({
           </p>
         </div>
 
-        <p className="px-1 pb-2 text-[12px] tracking-tight text-foreground/50">
-          {project.meta}
-        </p>
+        <div className="flex items-center justify-between gap-3 px-1 pb-2">
+          <p className="text-[12px] tracking-tight text-foreground/50">
+            {project.meta}
+          </p>
+          {project.href ? (
+            <a
+              href={project.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="focus-ring inline-flex items-center gap-1 text-[13px] font-medium text-foreground underline underline-offset-4"
+            >
+              <T en="Visit site" fr="Voir le site" />
+              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+          ) : null}
+        </div>
       </article>
     </FadeIn>
   );
