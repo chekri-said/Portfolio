@@ -2,7 +2,7 @@
 
 Personal portfolio of **Said Chekri**, a junior full-stack web developer in Meknès, Morocco, currently looking for an internship.
 
-**Live site:** _add your Vercel link here_
+**Live site:** [_add your Vercel link here_](https://csaid.vercel.app.)
 
 ## Features
 
@@ -75,7 +75,7 @@ Import this repository on [Vercel](https://vercel.com) and click **Deploy**. Eve
 
 - Email: chekrisaid87@gmail.com
 - LinkedIn: [said-chekri-c87](https://www.linkedin.com/in/said-chekri-c87)
-- GitHub: [csdgeschaft-a11y](https://github.com/csdgeschaft-a11y)
+- GitHub: [csdgeschaft-a11y](https://github.com/chekri-said)
 
 ## Credits
 

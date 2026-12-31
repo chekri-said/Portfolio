@@ -8,7 +8,7 @@ export const siteConfig = {
   url: host ? `https://${host}` : "http://localhost:3000",
   ogImage: "/og-image.png",
   creator: "Said Chekri",
-  authors: [{ name: "Said Chekri", url: "https://github.com/csdgeschaft-a11y" }],
+  authors: [{ name: "Said Chekri", url: "https://github.com/chekri-said" }],
   keywords: ["Said Chekri", "full-stack developer", "Meknès", "internship", "stage", "React", "PHP"],
 };
 

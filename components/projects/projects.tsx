@@ -36,7 +36,7 @@ const PROJECTS: Project[] = [
     icon: MapPin,
     iconLabel: "Hifd · حفظ",
     title: <T en="Always with the people you love." fr="Toujours avec eux." />,
-    description: <T en="My next app, made to stay close to your loved ones." fr="Ma prochaine application, pour rester proche de ses proches." />,
+    description: <T en="My next app, A GPS and SOS bracelet for people with Alzheimer's, with a web app." fr="Ma prochaine application, un bracelet GPS et SOS pour les personnes atteintes d'Alzheimer, avec une application web." />,
     meta: <T en="· Coming soon" fr="· Bientôt disponible" />,
     imageRatio:  1354 / 679,
     image: "/hifd.png",
