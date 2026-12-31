@@ -18,7 +18,7 @@ export function Hero(): ReactNode {
               <T en="Hey" fr="Salut" />
               , 
               
-              <T en=" I’m Said" fr="moi c’est Said" />
+              <T en=" I’m Said" fr=" moi c’est Said" />
             </p>
 
             <h1 className="text-[2.75rem] font-medium leading-[1.05] tracking-tight text-foreground md:text-[2.5rem] lg:text-[3.25rem]">
@@ -27,7 +27,7 @@ export function Hero(): ReactNode {
             </h1>
 
             <p className="max-w-[34ch] text-[22px] leading-[1.4] tracking-tight text-foreground/65">
-              <T en="Second-year student Meknes | Morocco, Building web applications and interactive interfaces with HTML, CSS, JavaScript, Python, React, PHP and MySQL." fr="Étudiant en deuxième année Meknès | Morocco, Développer des applications web et des interfaces interactives avec HTML, CSS, JavaScript, Python, React, PHP et MySQL." />
+              <T en="Second-year student in Meknès, Morocco. I build web applications and interactive interfaces with HTML, CSS, JavaScript, Python, React, PHP and MySQL." fr="Étudiant en deuxième année à Meknès, au Maroc. Développer des applications web et des interfaces interactives avec HTML, CSS, JavaScript, Python, React, PHP et MySQL." />
             </p>
 
             <HeroCtas />
